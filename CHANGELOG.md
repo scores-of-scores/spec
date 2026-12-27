@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add a MeloPresto example of music-system translation, tuning and timbre to the editorial practice guide. Existing profiles and format assessments are unchanged.
+
 ## 2026-12-05
 
 This revision broadens the framework to define documentary, critical and other musical editorial projects. No release tag, DOI or external project adoption is implied.
